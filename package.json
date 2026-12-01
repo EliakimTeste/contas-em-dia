@@ -1,0 +1,15 @@
+{
+  "name": "contas-em-dia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Planejamento financeiro pessoal por faturas e valores mensais.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "build": "node worker/build.mjs"
+  }
+}
