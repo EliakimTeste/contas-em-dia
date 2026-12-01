@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6f0">
+<title>Contas em Dia</title><meta name="description" content="Faturas, despesas e reembolsos em um só lugar.">
+<link rel="stylesheet" href="./style.css?v=fixas-sem-duplicacao-1"><script type="module" src="./app.mjs?v=historico-faturas-1"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <a href="#painel" class="brand"><span class="brand-mark" data-icon="mark"></span><span>Contas em Dia<small>Finanças pessoais</small></span></a>
+  <span class="nav-label">ESPAÇO PESSOAL</span>
+  <nav id="nav" aria-label="Navegação principal"></nav>
+  <div class="sidebar-footer"><span data-icon="lock"></span><span id="storage-label">Dados salvos no site</span></div>
+</aside>
+<main>
+  <header class="topbar"><span class="context"><span class="dot"></span> CONTROLE FINANCEIRO</span><div class="top-actions"><div class="month-switch"><button type="button" class="icon-button" id="prev" aria-label="Mês anterior"></button><label class="month-label"><span id="month-display"></span><input id="month" aria-label="Mês de referência" type="month"></label><button type="button" class="icon-button" id="next" aria-label="Próximo mês"></button></div><button class="button primary" id="add"><span data-icon="edit"></span> Atualizar fatura</button></div></header>
+  <div id="month-tabs" class="month-tabs" role="group" aria-label="Meses do planejamento"></div>
+  <div id="view" class="view"></div>
+  <footer class="main-footer">Contas em Dia <span>·</span> Planejamento financeiro pessoal</footer>
+</main>
+<dialog id="dialog"><form id="form"><div class="dialog-header"><h2 id="dialog-title"></h2><button type="button" class="icon-button close" aria-label="Fechar" data-action="close"></button></div><div id="fields"></div><p id="form-error" role="alert"></p><div id="dialog-actions"></div></form></dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="backup-input" accept=".json,application/json" hidden>
+</body></html>
